@@ -1,4 +1,4 @@
-ℹ️ UNB Games
+# 🕹 UNB Games
 
 ## Equipe de Desenvolvimento
 Nome | Git
