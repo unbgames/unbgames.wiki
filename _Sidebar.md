@@ -3,3 +3,4 @@
 - Sprint 3
 - Sprint 4
 - Sprint 5
+- [Como rodar o projeto](https://github.com/unbgames/unbgames/wiki/%E2%84%B9%EF%B8%8F-Como-rodar-o-projeto)
