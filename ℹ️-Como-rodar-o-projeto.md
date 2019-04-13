@@ -1,4 +1,4 @@
-# 🕹 unbgames platform
+# 🕹 UNB Games Platform
 
 ## Project setup
 ```
