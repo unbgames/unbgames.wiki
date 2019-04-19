@@ -1,0 +1,9 @@
+# 🕹 Planejamento
+
+Issue | Responsáveis | Situação
+------| ------------ | --------
+[#23](https://github.com/unbgames/unbgames/issues/23) - Refatorar script de parser de .md para .json   | Eduardo Júnio| -
+[#24](https://github.com/unbgames/unbgames/issues/24) - Refatorar template de README  | Eduardo Júnio | -
+[#19](https://github.com/unbgames/unbgames/issues/19) - Criar script para criação de um arquivo único contendo a lista de jogos| Lucas Pereira | -
+[#22](https://github.com/unbgames/unbgames/issues/22) - Configurar Integração Contínua  | Caio Nunes e Mateus Roriz | -
+[#20](https://github.com/unbgames/unbgames/issues/20) - Configurar docker para rodar as dependências e scripts | Eduardo Júnio | -
