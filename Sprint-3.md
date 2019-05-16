@@ -7,4 +7,3 @@ Issue | Responsáveis | Situação
 [#30](https://github.com/unbgames/unbgames/issues/30) -  Deploy automático do pages | Eduardo Júnio e Caio Nunes | Concluído
 [#26](https://github.com/unbgames/unbgames/issues/26) - Realizar o empacotamento para debian | Eduardo Júnio, Caio Nunes, Mateus Roriz, Lucas Pereira, Igor Araújo e Mariana Nunes. | Concluído
  
-# 😱 HELP
