@@ -1,0 +1,7 @@
+# 🕹 Planejamento
+
+Issue | Responsáveis | Situação
+------| ------------ | --------
+|   -  |      -       |      -
+
+ 
