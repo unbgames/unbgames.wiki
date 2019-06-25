@@ -9,3 +9,4 @@ Issue | Responsáveis | Situação
 |[#61 - SOLID: ](https://github.com/unbgames/unbgames/issues/61) Criar classes com responsabilidades únicas (princípio da responsabilidade única) no script de parser | Eduardo Júnio | Concluído
 |[#62 - SOLID: ](https://github.com/unbgames/unbgames/issues/62) Criar classes com responsabilidades únicas (princípio da responsabilidade única) no script de concatenação json | Mateus Roriz  | Concluído
 |[#57 - SOLID: ](https://github.com/unbgames/unbgames/issues/57) Criar classes com responsabilidades únicas na concatenação do JSON|     Lucas Pereira     |  Concluído
+|[#64 - Clean Code: ](https://github.com/unbgames/unbgames/issues/64)  Aplicar técnicas de Clean Code nos templates da aplicação Vue|Igor e Mariana   |  Concluído
